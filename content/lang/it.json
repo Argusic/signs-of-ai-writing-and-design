@@ -1,0 +1,164 @@
+{
+ "lang": "it",
+ "nouns_capitalized": false,
+ "joiners": "e|o",
+ "hard": [
+  "spero che (?:questo|ciò) (?:ti |vi )?(?:sia d['’]aiuto|aiuti)",
+  "certamente!",
+  "certo!",
+  "in quanto (?:modello linguistico|IA|intelligenza artificiale)",
+  "fammi sapere",
+  "fatemi sapere",
+  "vuoi che (?:io )?",
+  "lasciami (?:verificare|controllare)",
+  "mi dispiace, ma",
+  "ecco un['’]analisi dettagliata"
+ ],
+ "list_a": [
+  {
+   "en": "boasts",
+   "regex": "vant\\w*"
+  },
+  {
+   "en": "showcase",
+   "regex": "mett\\w* in mostra"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "addentr\\w*"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "immerg\\w*"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Inoltre,"
+  },
+  {
+   "en": "align with",
+   "regex": "in linea con"
+  },
+  {
+   "en": "bolster",
+   "regex": "rafforz\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "crucial\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "fondamental\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "ruolo chiave"
+  },
+  {
+   "en": "enhance",
+   "regex": "potenzi\\w*"
+  },
+  {
+   "en": "foster",
+   "regex": "favori(?:re|sce|scono|to)\\b"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "sottoline\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "evidenzi\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "intricat\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "sfaccettat\\w*"
+  },
+  {
+   "en": "landscape (abstract)",
+   "regex": "panorama"
+  },
+  {
+   "en": "meticulous",
+   "regex": "meticolos\\w*"
+  },
+  {
+   "en": "robust",
+   "regex": "robust\\w*"
+  },
+  {
+   "en": "testament",
+   "regex": "testimonianza"
+  },
+  {
+   "en": "valuable",
+   "regex": "prezios\\w*"
+  },
+  {
+   "en": "vibrant",
+   "regex": "vibrant\\w*"
+  },
+  {
+   "en": "enduring legacy",
+   "regex": "eredità duratura"
+  },
+  {
+   "en": "nestled, in the heart of",
+   "regex": "nel cuore di"
+  },
+  {
+   "en": "nestled, in the heart of",
+   "regex": "incastonat\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "rinomat\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "rivoluzionari\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "all['’]avanguardia"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "ampia gamma"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "vasta gamma"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "una miriade"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "senza soluzione di continuità"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "impeccabil\\w*"
+  }
+ ],
+ "list_b": [],
+ "patterns": {
+  "Puffery about significance": "(?:gioca|svolge) un ruolo (?:cruciale|chiave|fondamentale|centrale)|è una testimonianza|segna una svolta|in continua evoluzione|nel mondo (?:di oggi|odierno)",
+  "Trailing -ing analysis clause": ", (?:sottolineando|garantendo|assicurando|evidenziando|riflettendo)\\b",
+  "Vague connection": "in relazione a|associat\\w* a",
+  "Weasel attribution": "gli esperti (?:dicono|concordano|sostengono)|molti utenti|alcuni critici",
+  "Contrast formula": "non solo [^.;:!?]{1,80}?,? ma|non è [^.;:!?]{1,40}?, è",
+  "Avoiding is and has": "funge da|si pone come",
+  "Hedging about information": "è importante (?:notare|sottolineare|ricordare)|vale la pena (?:notare|sottolineare)|in base alle informazioni disponibili",
+  "Summary ending": "(?:(?<=^)|(?<=[.!?]\\s))(?:In sintesi|In conclusione|In definitiva|Nel complesso),",
+  "\"Despite challenges\" ending": "nonostante (?:i|le|questi|queste|alcune|alcuni) [^.]{0,80}?(?:sfide|limiti)|affronta (?:diverse|numerose) sfide",
+  "Directory padding": "è elencat\\w*"
+ }
+}

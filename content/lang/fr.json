@@ -1,0 +1,206 @@
+{
+ "lang": "fr",
+ "nouns_capitalized": false,
+ "joiners": "et|ou",
+ "hard": [
+  "j['’]espère que cela (?:vous )?aide",
+  "bien sûr\\s?!",
+  "certainement\\s?!",
+  "avec plaisir\\s?!",
+  "en tant que (?:modèle de langage|IA|intelligence artificielle)",
+  "n['’]hésitez pas à me (?:le )?faire savoir",
+  "faites-moi savoir",
+  "voulez-vous que je",
+  "laissez-moi (?:vérifier|compiler|regarder)",
+  "selon ma dernière mise à jour",
+  "je suis désolé, mais",
+  "voici une (?:analyse|ventilation) détaillée"
+ ],
+ "list_a": [
+  {
+   "en": "boasts",
+   "regex": "se targue\\w*"
+  },
+  {
+   "en": "boasts",
+   "regex": "arbore\\w*"
+  },
+  {
+   "en": "showcase",
+   "regex": "met(?:tre|tent)? en valeur"
+  },
+  {
+   "en": "showcase",
+   "regex": "met(?:tre|tent)? en avant"
+  },
+  {
+   "en": "leverage (verb)",
+   "regex": "exploit(?:er|e|ent|ant)\\b"
+  },
+  {
+   "en": "leverage (verb)",
+   "regex": "tirer parti"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "plong(?:er|eons|ez) (?:dans|au cœur)"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "se pencher sur"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))De plus,"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))En outre,"
+  },
+  {
+   "en": "align with",
+   "regex": "en phase avec"
+  },
+  {
+   "en": "align with",
+   "regex": "s['’]align\\w* sur"
+  },
+  {
+   "en": "bolster",
+   "regex": "renforc\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "crucia\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "primordia\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "rôle (?:clé|central|déterminant)"
+  },
+  {
+   "en": "enhance",
+   "regex": "sublim\\w*"
+  },
+  {
+   "en": "enhance",
+   "regex": "rehauss\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "soulign\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "mettre en lumière"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "complexité"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "multifacette\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "à multiples facettes"
+  },
+  {
+   "en": "landscape (abstract)",
+   "regex": "paysage"
+  },
+  {
+   "en": "meticulous",
+   "regex": "méticuleu\\w*"
+  },
+  {
+   "en": "meticulous",
+   "regex": "minutieu\\w*"
+  },
+  {
+   "en": "robust",
+   "regex": "robuste\\w*"
+  },
+  {
+   "en": "testament",
+   "regex": "témoign\\w* de"
+  },
+  {
+   "en": "valuable",
+   "regex": "précieu\\w*"
+  },
+  {
+   "en": "vibrant",
+   "regex": "éclatant\\w*"
+  },
+  {
+   "en": "vibrant",
+   "regex": "vibrant\\w*"
+  },
+  {
+   "en": "enduring legacy",
+   "regex": "héritage durable"
+  },
+  {
+   "en": "nestled, in the heart of",
+   "regex": "niché\\w*"
+  },
+  {
+   "en": "nestled, in the heart of",
+   "regex": "au cœur de"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "renommé\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "révolutionnaire\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "incontournable\\w*"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "large éventail"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "vaste gamme"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "une multitude de"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "sans accroc"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "sans faille"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "en toute transparence"
+  }
+ ],
+ "list_b": [],
+ "patterns": {
+  "Puffery about significance": "joue un rôle (?:crucial|clé|central|essentiel|déterminant)|marque un tournant|en constante évolution|pose les jalons|dans le monde (?:actuel|d['’]aujourd['’]hui)",
+  "Trailing -ing analysis clause": ", (?:soulignant|garantissant|assurant|reflétant|mettant en valeur|témoignant)\\b",
+  "Vague connection": "en lien avec|associé\\w* à",
+  "Weasel attribution": "les experts (?:s['’]accordent|affirment|estiment)|de nombreux utilisateurs|certains critiques",
+  "Contrast formula": "non seulement [^.;:!?]{1,80}?,? mais|ce n['’]est pas [^.;:!?]{1,40}?, c['’]est",
+  "Avoiding is and has": "sert de|fait office de|se pose en",
+  "Hedging about information": "il est (?:important|essentiel|crucial) de (?:noter|souligner|rappeler)|il convient de noter|selon les informations disponibles",
+  "Summary ending": "(?:(?<=^)|(?<=[.!?]\\s))(?:En résumé|En conclusion|Pour conclure|En somme|Dans l['’]ensemble),",
+  "\"Despite challenges\" ending": "malgré (?:ses|ces|les|leurs) [^.]{0,80}?(?:défis|limites)|fait face à (?:de nombreux|plusieurs) défis",
+  "Directory padding": "est répertorié\\w*"
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "lang": "de",
+ "nouns_capitalized": true,
+ "joiners": "und|oder",
+ "hard": [
+  "ich hoffe, (?:das|dies) hilft",
+  "gerne!",
+  "natürlich!",
+  "selbstverständlich!",
+  "als KI[- ]?(?:Sprachmodell|Assistent|Modell)",
+  "als (?:großes )?Sprachmodell",
+  "lass(?:en Sie)? (?:mich|es mich) wissen",
+  "möchte(?:st du|n Sie), dass ich",
+  "lass(?:en Sie)? mich (?:prüfen|überprüfen|zusammenstellen|nachsehen)",
+  "nach meinem letzten (?:Wissensstand|Kenntnisstand)",
+  "es tut mir leid, aber",
+  "hier ist eine (?:detaillierte|ausführliche) (?:Übersicht|Aufschlüsselung)"
+ ],
+ "list_a": [
+  {
+   "en": "boasts",
+   "regex": "glänz\\w* mit"
+  },
+  {
+   "en": "boasts",
+   "regex": "punktet mit"
+  },
+  {
+   "en": "boasts",
+   "regex": "wartet mit [^.]{1,40} auf"
+  },
+  {
+   "en": "showcase",
+   "regex": "zur Schau stell\\w*"
+  },
+  {
+   "en": "showcase",
+   "regex": "unter Beweis stell\\w*"
+  },
+  {
+   "en": "leverage (verb)",
+   "regex": "nutzbar mach\\w*"
+  },
+  {
+   "en": "leverage (verb)",
+   "regex": "Hebelwirkung"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "eintauch\\w*"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "Deep Dive"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "tiefer Einblick"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Darüber hinaus"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Zusätzlich,"
+  },
+  {
+   "en": "align with",
+   "regex": "im Einklang mit"
+  },
+  {
+   "en": "bolster",
+   "regex": "untermauer\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "entscheidend\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "maßgeblich\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "unerlässlich\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "zentrale Rolle"
+  },
+  {
+   "en": "enhance",
+   "regex": "aufwert\\w*"
+  },
+  {
+   "en": "foster",
+   "regex": "förder\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "unterstreich\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "verdeutlich\\w*"
+  },
+  {
+   "en": "interplay",
+   "regex": "Zusammenspiel\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "vielschichtig\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "facettenreich\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "vielseitig\\w*"
+  },
+  {
+   "en": "landscape (abstract)",
+   "regex": "\\w*landschaft\\w*"
+  },
+  {
+   "en": "meticulous",
+   "regex": "akribisch\\w*"
+  },
+  {
+   "en": "robust",
+   "regex": "robust\\w*"
+  },
+  {
+   "en": "testament",
+   "regex": "Zeugnis"
+  },
+  {
+   "en": "testament",
+   "regex": "zeugt von"
+  },
+  {
+   "en": "valuable",
+   "regex": "wertvoll\\w*"
+  },
+  {
+   "en": "vibrant",
+   "regex": "lebendig\\w*"
+  },
+  {
+   "en": "vibrant",
+   "regex": "lebhaft\\w*"
+  },
+  {
+   "en": "enduring legacy",
+   "regex": "bleibende\\w* (?:Erbe|Eindruck)"
+  },
+  {
+   "en": "nestled, in the heart of",
+   "regex": "eingebettet"
+  },
+  {
+   "en": "nestled, in the heart of",
+   "regex": "im Herzen"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "renommiert\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "bahnbrechend\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "wegweisend\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "revolutionär\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "beeindruckend\\w*"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "breite Palette"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "vielfältige Auswahl"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "eine Vielzahl"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "nahtlos\\w*"
+  }
+ ],
+ "list_b": [],
+ "patterns": {
+  "Puffery about significance": "spielt eine (?:entscheidende|zentrale|wichtige|maßgebliche|Schlüssel)\\s?Rolle|ist ein Beweis für|setzt Maßstäbe|markiert einen Wendepunkt|in einer sich (?:ständig |stetig )?(?:wandelnden|verändernden)|in der heutigen (?:schnelllebigen|digitalen) Welt",
+  "Trailing -ing analysis clause": ", (?:was|wodurch|womit) [^.]{0,80}?(?:unterstreicht|hervorhebt|sicherstellt|gewährleistet|widerspiegelt)|, und sorgt (?:so|damit) für",
+  "Vague connection": "im Zusammenhang mit|in Verbindung mit",
+  "Weasel attribution": "Experten (?:sagen|meinen|sind sich einig)|viele Nutzer (?:berichten|loben|sagen)|Branchenberichte|einige Kritiker",
+  "Contrast formula": "nicht nur [^.;:!?]{1,80}?,? sondern|(?:es|das) ist nicht [^.;:!?]{1,40}?, (?:es|das) ist",
+  "Avoiding is and has": "dient als|fungiert als|steht als",
+  "Hedging about information": "es ist wichtig, zu (?:beachten|bedenken|erwähnen)|es ist wichtig zu (?:beachten|bedenken|erwähnen)|es sei darauf hingewiesen|erwähnenswert|auf Grundlage der verfügbaren Informationen|nach derzeitigem Kenntnisstand",
+  "Summary ending": "(?:(?<=^)|(?<=[.!?]\\s))(?:Zusammenfassend|Abschließend|Alles in allem|Insgesamt,|Fazit:)",
+  "\"Despite challenges\" ending": "trotz (?:seiner|ihrer|dieser|der) [^.]{0,80}?(?:Herausforderungen|Einschränkungen)|steht vor (?:einigen|zahlreichen|vielen) Herausforderungen",
+  "Directory padding": "ist [^.]{1,40} gelistet|pflegt eine aktive"
+ }
+}

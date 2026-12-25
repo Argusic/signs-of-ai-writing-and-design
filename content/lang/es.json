@@ -1,0 +1,174 @@
+{
+ "lang": "es",
+ "nouns_capitalized": false,
+ "joiners": "y|o",
+ "hard": [
+  "espero que (?:esto )?te (?:sea de )?ayud\\w*",
+  "¡claro!",
+  "¡por supuesto!",
+  "¡desde luego!",
+  "como (?:modelo de lenguaje|IA|inteligencia artificial)",
+  "no dudes en decírmelo",
+  "házmelo saber",
+  "avísame",
+  "¿quieres que",
+  "déjame (?:comprobar|verificar|revisar)",
+  "lo siento, pero",
+  "aquí tienes un desglose detallado"
+ ],
+ "list_a": [
+  {
+   "en": "boasts",
+   "regex": "presum\\w* de"
+  },
+  {
+   "en": "boasts",
+   "regex": "hace gala de"
+  },
+  {
+   "en": "showcase",
+   "regex": "pone de manifiesto"
+  },
+  {
+   "en": "showcase",
+   "regex": "exhib\\w*"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "profundiz\\w*"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "sumerg\\w*"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Además,"
+  },
+  {
+   "en": "align with",
+   "regex": "en consonancia con"
+  },
+  {
+   "en": "align with",
+   "regex": "alineado con"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "crucial\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "fundamental\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "papel clave"
+  },
+  {
+   "en": "enhance",
+   "regex": "realz\\w*"
+  },
+  {
+   "en": "foster",
+   "regex": "foment\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "subray\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "destac\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "intrincad\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "multifacétic\\w*"
+  },
+  {
+   "en": "landscape (abstract)",
+   "regex": "panorama"
+  },
+  {
+   "en": "meticulous",
+   "regex": "meticulos\\w*"
+  },
+  {
+   "en": "meticulous",
+   "regex": "minucios\\w*"
+  },
+  {
+   "en": "robust",
+   "regex": "robust\\w*"
+  },
+  {
+   "en": "testament",
+   "regex": "testimonio"
+  },
+  {
+   "en": "valuable",
+   "regex": "valios\\w*"
+  },
+  {
+   "en": "vibrant",
+   "regex": "vibrante\\w*"
+  },
+  {
+   "en": "enduring legacy",
+   "regex": "legado duradero"
+  },
+  {
+   "en": "nestled, in the heart of",
+   "regex": "en el corazón de"
+  },
+  {
+   "en": "nestled, in the heart of",
+   "regex": "enclavad\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "renombrad\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "revolucionari\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "de vanguardia"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "amplia gama"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "una gran variedad"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "sin fisuras"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "impecable\\w*"
+  }
+ ],
+ "list_b": [],
+ "patterns": {
+  "Puffery about significance": "(?:desempeña|juega) un papel (?:crucial|clave|fundamental|central)|es un testimonio|marca un antes y un después|en constante evolución|en el mundo (?:actual|de hoy)",
+  "Trailing -ing analysis clause": ", (?:destacando|garantizando|asegurando|reflejando|subrayando)\\b",
+  "Vague connection": "en relación con|asociad\\w* (?:a|con)",
+  "Weasel attribution": "los expertos (?:dicen|coinciden|afirman)|muchos usuarios|algunos críticos",
+  "Contrast formula": "no solo [^.;:!?]{1,80}?,? sino|no es [^.;:!?]{1,40}?, es",
+  "Avoiding is and has": "sirve como|actúa como",
+  "Hedging about information": "es importante (?:tener en cuenta|destacar|señalar|recordar)|cabe (?:destacar|señalar|mencionar)|vale la pena (?:destacar|mencionar)|según la información disponible",
+  "Summary ending": "(?:(?<=^)|(?<=[.!?]\\s))(?:En resumen|En conclusión|En definitiva|En general),",
+  "\"Despite challenges\" ending": "a pesar de (?:sus|estos|estas|los|las) [^.]{0,80}?(?:desafíos|limitaciones|retos)|se enfrenta a (?:varios|numerosos) (?:desafíos|retos)",
+  "Directory padding": "figura en (?:el|los) (?:listado|registro|directorio)\\w*"
+ }
+}

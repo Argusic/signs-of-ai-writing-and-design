@@ -1,0 +1,168 @@
+{
+ "lang": "nl",
+ "nouns_capitalized": false,
+ "joiners": "en|of",
+ "hard": [
+  "ik hoop dat dit helpt",
+  "zeker!",
+  "natuurlijk!",
+  "als (?:AI-)?taalmodel",
+  "als AI-assistent",
+  "laat (?:het )?me weten",
+  "wil je dat ik",
+  "laat me (?:controleren|verifiëren|kijken)",
+  "het spijt me, maar",
+  "hier is een gedetailleerd\\w* overzicht"
+ ],
+ "list_a": [
+  {
+   "en": "boasts",
+   "regex": "pronk\\w* met"
+  },
+  {
+   "en": "showcase",
+   "regex": "etaleer\\w*"
+  },
+  {
+   "en": "showcase",
+   "regex": "etaleert"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "duik\\w* [^.]{0,15}\\bin\\b"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "diepgaand\\w*"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Daarnaast,"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Bovendien,"
+  },
+  {
+   "en": "align with",
+   "regex": "in lijn met"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "cruciaa?l\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "van essentieel belang"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "sleutelrol"
+  },
+  {
+   "en": "enhance",
+   "regex": "naar een hoger niveau"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "onderstre\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "benadruk\\w*"
+  },
+  {
+   "en": "interplay",
+   "regex": "samenspel"
+  },
+  {
+   "en": "landscape (abstract)",
+   "regex": "landschap"
+  },
+  {
+   "en": "meticulous",
+   "regex": "nauwgezet\\w*"
+  },
+  {
+   "en": "meticulous",
+   "regex": "minutieu\\w*"
+  },
+  {
+   "en": "robust",
+   "regex": "robuust\\w*"
+  },
+  {
+   "en": "robust",
+   "regex": "robuuste"
+  },
+  {
+   "en": "testament",
+   "regex": "getuigt van"
+  },
+  {
+   "en": "valuable",
+   "regex": "waardevol\\w*"
+  },
+  {
+   "en": "vibrant",
+   "regex": "levendig\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "veelzijdig\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "veelzijdige"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "gerenommeerd\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "baanbrekend\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "revolutionair\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "ongeëvenaard\\w*"
+  },
+  {
+   "en": "nestled, in the heart of",
+   "regex": "in het hart van"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "breed scala"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "een scala aan"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "uitgebreid assortiment"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "naadlo\\w*"
+  }
+ ],
+ "list_b": [],
+ "patterns": {
+  "Puffery about significance": "speelt een (?:cruciale|belangrijke|centrale) rol|is een bewijs van|markeert een keerpunt|in een (?:steeds |snel )?veranderend\\w*|in de (?:huidige|digitale) wereld",
+  "Trailing -ing analysis clause": ", (?:wat|waardoor|waarmee) [^.]{0,80}?(?:onderstreept|benadrukt|garandeert|weerspiegelt)",
+  "Vague connection": "in verband met|geassocieerd met",
+  "Weasel attribution": "experts (?:zeggen|zijn het eens)|veel gebruikers (?:melden|zeggen)|sommige critici",
+  "Contrast formula": "niet alleen [^.;:!?]{1,80}?,? maar|het is niet [^.;:!?]{1,40}?, het is",
+  "Avoiding is and has": "dient als|fungeert als",
+  "Hedging about information": "het is belangrijk om (?:op te merken|te onthouden)|het is vermeldenswaard|vermeldenswaard is|op basis van (?:de )?beschikbare informatie",
+  "Summary ending": "(?:(?<=^)|(?<=[.!?]\\s))(?:Samenvattend|Kortom|Concluderend|Al met al|Over het geheel genomen)",
+  "\"Despite challenges\" ending": "ondanks (?:de|zijn|haar|deze) [^.]{0,80}?(?:uitdagingen|beperkingen)|staat voor (?:verschillende|vele) uitdagingen",
+  "Directory padding": "staat vermeld"
+ }
+}

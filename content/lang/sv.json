@@ -1,0 +1,164 @@
+{
+ "lang": "sv",
+ "nouns_capitalized": false,
+ "joiners": "och|eller",
+ "hard": [
+  "jag hoppas att (?:detta|det här) hjälper",
+  "absolut!",
+  "självklart!",
+  "som en (?:AI|språkmodell)",
+  "låt mig veta",
+  "hör av dig",
+  "vill du att jag",
+  "låt mig (?:kontrollera|verifiera|kolla)",
+  "jag är ledsen, men",
+  "här är en detaljerad (?:genomgång|översikt)"
+ ],
+ "list_a": [
+  {
+   "en": "boasts",
+   "regex": "skryter med"
+  },
+  {
+   "en": "boasts",
+   "regex": "stoltserar med"
+  },
+  {
+   "en": "showcase",
+   "regex": "visar upp"
+  },
+  {
+   "en": "leverage (verb)",
+   "regex": "utnyttja\\w*"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "dyk\\w* ner i"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "djupdyk\\w*"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Dessutom,"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Utöver detta"
+  },
+  {
+   "en": "align with",
+   "regex": "i linje med"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "avgörande"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "nyckelroll"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "central roll"
+  },
+  {
+   "en": "foster",
+   "regex": "främja\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "understryk\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "framhäv\\w*"
+  },
+  {
+   "en": "interplay",
+   "regex": "samspel\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "intrikat\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "mångfacetterad\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "mångsidig\\w*"
+  },
+  {
+   "en": "landscape (abstract)",
+   "regex": "landskap\\w*"
+  },
+  {
+   "en": "meticulous",
+   "regex": "minutiös\\w*"
+  },
+  {
+   "en": "meticulous",
+   "regex": "noggrant utvald\\w*"
+  },
+  {
+   "en": "robust",
+   "regex": "robust\\w*"
+  },
+  {
+   "en": "testament",
+   "regex": "vittnar om"
+  },
+  {
+   "en": "valuable",
+   "regex": "värdefull\\w*"
+  },
+  {
+   "en": "vibrant",
+   "regex": "livfull\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "renommerad\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "banbrytande"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "revolutionerande"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "oöverträffad\\w*"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "ett brett (?:utbud|urval)"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "en uppsjö"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "sömlös\\w*"
+  }
+ ],
+ "list_b": [],
+ "patterns": {
+  "Puffery about significance": "spelar en (?:avgörande|viktig|central) roll|är ett bevis på|markerar ett skifte|i ett (?:ständigt )?föränderligt|i dagens (?:värld|snabba|digitala)",
+  "Trailing -ing analysis clause": ", (?:vilket|som) [^.]{0,80}?(?:understryker|framhäver|säkerställer|garanterar|speglar)",
+  "Vague connection": "i samband med|förknippad\\w* med",
+  "Weasel attribution": "experter (?:säger|är överens)|många användare (?:säger|vittnar)|vissa kritiker",
+  "Contrast formula": "inte bara [^.;:!?]{1,80}?,? utan|det är inte [^.;:!?]{1,40}?, det är",
+  "Avoiding is and has": "fungerar som|tjänar som",
+  "Hedging about information": "det är viktigt att (?:notera|komma ihåg)|värt att notera|baserat på tillgänglig information",
+  "Summary ending": "(?:(?<=^)|(?<=[.!?]\\s))(?:Sammanfattningsvis|Sammantaget|Avslutningsvis|Allt som allt)",
+  "\"Despite challenges\" ending": "trots (?:sina|dessa|de) [^.]{0,80}?(?:utmaningar|begränsningar)|står inför (?:flera|många) utmaningar",
+  "Directory padding": "är listad\\w* (?:i|på)"
+ }
+}

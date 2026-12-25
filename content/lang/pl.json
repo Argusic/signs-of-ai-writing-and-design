@@ -1,0 +1,147 @@
+{
+ "lang": "pl",
+ "nouns_capitalized": false,
+ "joiners": "i|oraz|lub|albo",
+ "hard": [
+  "mam nadzieję, że (?:to )?pomo\\w*",
+  "oczywiście!",
+  "jasne!",
+  "jako (?:model językowy|AI|sztuczna inteligencja)",
+  "daj (?:mi )?znać",
+  "czy chcesz, żebym",
+  "pozwól, że (?:sprawdzę|zweryfikuję)",
+  "przykro mi, ale",
+  "oto szczegółowe (?:zestawienie|omówienie)"
+ ],
+ "list_a": [
+  {
+   "en": "boasts",
+   "regex": "może pochwalić się"
+  },
+  {
+   "en": "boasts",
+   "regex": "szczyci się"
+  },
+  {
+   "en": "showcase",
+   "regex": "eksponuj\\w*"
+  },
+  {
+   "en": "delve, deep dive",
+   "regex": "zagłębi\\w*"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Ponadto,"
+  },
+  {
+   "en": "additionally (opening a sentence)",
+   "regex": "(?:(?<=^)|(?<=[.!?]\\s))Dodatkowo,"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "kluczow\\w*"
+  },
+  {
+   "en": "crucial, pivotal, vital role",
+   "regex": "fundamentaln\\w*"
+  },
+  {
+   "en": "bolster, enhance",
+   "regex": "wzmacnia\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "podkreśl\\w*"
+  },
+  {
+   "en": "highlight (verb), underscore (verb)",
+   "regex": "uwydatni\\w*"
+  },
+  {
+   "en": "interplay",
+   "regex": "wzajemne oddziaływanie"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "zawił\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "wielowymiarow\\w*"
+  },
+  {
+   "en": "intricate, multifaceted",
+   "regex": "wszechstronn\\w*"
+  },
+  {
+   "en": "landscape (abstract)",
+   "regex": "krajobraz\\w*"
+  },
+  {
+   "en": "meticulous",
+   "regex": "skrupulatn\\w*"
+  },
+  {
+   "en": "meticulous",
+   "regex": "drobiazgow\\w*"
+  },
+  {
+   "en": "robust",
+   "regex": "solidn\\w*"
+  },
+  {
+   "en": "testament",
+   "regex": "świadectw\\w*"
+  },
+  {
+   "en": "valuable",
+   "regex": "cenn\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "renomowan\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "przełomow\\w*"
+  },
+  {
+   "en": "renowned, groundbreaking",
+   "regex": "rewolucyjn\\w*"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "szeroka gama"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "szeroki wachlarz"
+  },
+  {
+   "en": "diverse array, wide array",
+   "regex": "bogata oferta"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "bezproblemow\\w*"
+  },
+  {
+   "en": "seamless (LLM favorite)",
+   "regex": "bezszwow\\w*"
+  }
+ ],
+ "list_b": [],
+ "patterns": {
+  "Puffery about significance": "odgrywa (?:kluczową|istotną|ważną|centralną) rolę|jest świadectwem|stanowi przełom|w dynamicznie zmieniającym się|w dzisiejszym (?:świecie|dynamicznym)",
+  "Trailing -ing analysis clause": ", (?:podkreślając|zapewniając|gwarantując|odzwierciedlając|co podkreśla|co zapewnia)\\b",
+  "Vague connection": "w związku z|powiązan\\w* z",
+  "Weasel attribution": "eksperci (?:twierdzą|zgadzają się|mówią)|wielu użytkowników (?:twierdzi|zauważa|chwali)|niektórzy krytycy",
+  "Contrast formula": "nie tylko [^.;:!?]{1,80}?,? ale|to nie [^.;:!?]{1,40}?, to",
+  "Avoiding is and has": "służy jako|pełni (?:rolę|funkcję)|stanowi",
+  "Hedging about information": "warto (?:zauważyć|zaznaczyć|podkreślić|wspomnieć)|należy (?:zauważyć|pamiętać|podkreślić)|na podstawie dostępnych informacji",
+  "Summary ending": "(?:(?<=^)|(?<=[.!?]\\s))(?:Podsumowując|Reasumując|Ogólnie rzecz biorąc|Na zakończenie)",
+  "\"Despite challenges\" ending": "mimo (?:swoich|tych|pewnych) [^.]{0,80}?(?:wyzwań|ograniczeń)|stoi przed (?:wieloma|licznymi) wyzwaniami",
+  "Directory padding": "jest wymienion\\w* (?:w|na)"
+ }
+}
